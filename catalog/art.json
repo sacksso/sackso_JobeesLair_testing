@@ -375,6 +375,7 @@
 "PPSA17837":{"cover":["https://image.api.playstation.com/vulcan/ap/rnd/202402/0710/960f6bbbc273c71ebeeed3a5fea59de9f1eaf7a6fb7fa725.png","https://image.api.playstation.com/vulcan/ap/rnd/202402/0710/22746aa3f1b3b99ca35975c260d8e7abccc723f628d306ff.jpg","https://image.api.playstation.com/vulcan/ap/rnd/202402/0710/3df0e1762b1c7e768e00d7211f24f290d6eb69f477d1f175.png"],"hero":"https://image.api.playstation.com/vulcan/ap/rnd/202402/0710/b759be84cbf71047a0f2d469e01819a0d7aca58b4fe1841a.jpg"},
 "PPSA17868":{"cover":["https://image.api.playstation.com/vulcan/ap/rnd/202310/1107/9849ee4a0a688c0125aa05131b35a1fcd3f482f03da7b804.png","https://image.api.playstation.com/vulcan/ap/rnd/202310/1107/1e129276ebf09b4e216eb241209c7fdd7cdb233a0888b048.png","https://image.api.playstation.com/vulcan/ap/rnd/202310/1107/182b9fa06c46b06e0ae89dcea64f3f477e783a2447e1f472.png"],"hero":"https://image.api.playstation.com/vulcan/ap/rnd/202310/1107/748d5f900dd624943e7549517687eebbd7045e2204270c05.png"},
 "PPSA17882":{"cover":["https://image.api.playstation.com/vulcan/ap/rnd/202310/0302/244500d29ffbe9709a1006dc7505978e0423cd1a31780f33.png","https://image.api.playstation.com/vulcan/ap/rnd/202304/0402/95f11d55d640a0cc2f482b4e69da1dc642d4d0c5858686de.jpg","https://image.api.playstation.com/vulcan/ap/rnd/202304/0402/4794f5cd92be4fc09505a8c10e7af031fb6885250c749b76.jpg"],"hero":"https://image.api.playstation.com/vulcan/ap/rnd/202304/0406/8061f27f20ac905bc79e7a171c3d566a841bcf46c0bcf619.jpg"},
+"PPSA17911":{"cover":["https://image.api.playstation.com/vulcan/ap/rnd/202602/2617/cd05896e5a75c506dff3f1e5cdd90c59f12b72d9f1474e33.png","https://image.api.playstation.com/vulcan/ap/rnd/202602/2617/62055a3631fc323fd760bc28840e3451f77523d1fb2d83d8.jpg","https://image.api.playstation.com/vulcan/ap/rnd/202602/2617/71f5efcf07e721f0a0f9deed7d1bfe427e753c34ae32dd41.jpg"],"hero":"https://image.api.playstation.com/vulcan/ap/rnd/202602/2617/2cbed595b92bcc4da03741411eabf04a0fc9ea94ee200d52.jpg"},
 "PPSA17929":{"cover":["https://image.api.playstation.com/vulcan/ap/rnd/202308/2913/1bb775393341fe2872c932d7f7f1f7292269be34ed73f367.png","https://image.api.playstation.com/vulcan/ap/rnd/202308/2913/20091c83983aff67a4d348df70bfceed7bfa4e054b7402c3.jpg","https://image.api.playstation.com/vulcan/ap/rnd/202308/2913/f6d2db5bac5f03b0d7202f403f0d6cf4644e5b7fdf89d588.jpg"],"hero":"https://image.api.playstation.com/vulcan/ap/rnd/202308/2913/3d4d3533c02ead45a0648085ab6bb440e1fc944570263e15.jpg"},
 "PPSA17995":{"cover":["https://image.api.playstation.com/vulcan/ap/rnd/202401/2422/9d4b28f09f15d29b313d7b70486c216b0616b3535212532f.png","https://image.api.playstation.com/vulcan/ap/rnd/202401/2422/6d5fe31185e62c6567fb4b5761ffa8ad365dc143cbecadaa.jpg"]},
 "PPSA18026":{"cover":["https://image.api.playstation.com/vulcan/ap/rnd/202401/1212/3e9face5939ff74cb52fc44508cd42d0481d85f3612a09e9.png","https://image.api.playstation.com/vulcan/ap/rnd/202401/1811/851a87ff8fed13fc7f2d35252bdd94511f410a07ac270194.png","https://image.api.playstation.com/vulcan/ap/rnd/202401/1811/969896cdbe6bb76d12d50cbfc1d8740d93a19e270643299f.png"],"hero":"https://image.api.playstation.com/vulcan/ap/rnd/202401/1811/2d553b0070a016f960fda89728ec2bc6040c278c68f04a16.png"},
@@ -742,8 +743,9 @@
 "PPSA90717":{"none":true,"at":"2026-12-10"},
 "PPSA94004":{"none":true,"at":"2026-12-03"},
 "PPSA95454":{"none":true,"at":"2026-12-04"},
+"PPSA97867":{"none":true,"at":"2026-12-11"},
 "PPSA99180":{"none":true,"at":"2026-12-02"},
 "PPSA99305":{"none":true,"at":"2026-12-06"},
-"PPSA99630":{"none":true,"at":"2026-11-27"},
+"PPSA99630":{"none":true,"at":"2026-12-11"},
 "PPSA99903":{"none":true,"at":"2026-12-06"}
 }
